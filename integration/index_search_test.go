@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/assert"
 
 	"github.com/stretchr/testify/require"
