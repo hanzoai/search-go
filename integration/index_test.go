@@ -4,7 +4,7 @@ import (
 	"crypto/tls"
 	"testing"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/require"
 )
 

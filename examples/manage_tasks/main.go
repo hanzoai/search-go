@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 )
 
 // Document represents a simple document structure

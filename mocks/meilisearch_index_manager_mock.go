@@ -10,7 +10,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 	mock "github.com/stretchr/testify/mock"
 )
 

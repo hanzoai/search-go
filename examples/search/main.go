@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 )
 
 func main() {
