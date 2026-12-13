@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 )
 
 func main() {

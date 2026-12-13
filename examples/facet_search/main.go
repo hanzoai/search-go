@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 )
 
 // Book represents a book document with facetable attributes

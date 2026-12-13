@@ -1,4 +1,4 @@
-module github.com/hanzoai/search-go
+module hanzo.ai/search-go
 
 go 1.20
 

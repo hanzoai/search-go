@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/hanzoai/search-go"
+	"hanzo.ai/search-go"
 )
 
 // User represents a user document
