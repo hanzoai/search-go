@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"hanzo.ai/search-go"
 )
 
 func Test_ListSearchRule(t *testing.T) {

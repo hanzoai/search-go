@@ -8,8 +8,8 @@ import (
 	"context"
 	"io"
 
-	"hanzo.ai/search-go"
 	mock "github.com/stretchr/testify/mock"
+	"hanzo.ai/search-go"
 )
 
 // NewMockmeilisearchDocumentManager creates a new instance of MockmeilisearchDocumentManager. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.

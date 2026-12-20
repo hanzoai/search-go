@@ -3,9 +3,9 @@ package integration
 import (
 	"testing"
 
-	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"hanzo.ai/search-go"
 )
 
 func Test_GetChatWorkspace(t *testing.T) {

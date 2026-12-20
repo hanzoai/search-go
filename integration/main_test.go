@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/require"
+	"hanzo.ai/search-go"
 )
 
 var (

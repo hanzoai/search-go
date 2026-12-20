@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/require"
+	"hanzo.ai/search-go"
 )
 
 func TestIndex_GetTask(t *testing.T) {

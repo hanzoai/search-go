@@ -4,8 +4,8 @@ import (
 	"crypto/tls"
 	"testing"
 
-	"hanzo.ai/search-go"
 	"github.com/stretchr/testify/require"
+	"hanzo.ai/search-go"
 )
 
 func TestIndex_Delete(t *testing.T) {

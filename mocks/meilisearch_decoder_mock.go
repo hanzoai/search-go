@@ -5,8 +5,8 @@
 package mocks
 
 import (
-	"hanzo.ai/search-go"
 	mock "github.com/stretchr/testify/mock"
+	"hanzo.ai/search-go"
 )
 
 // NewMockmeilisearchDecoder creates a new instance of MockmeilisearchDecoder. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.

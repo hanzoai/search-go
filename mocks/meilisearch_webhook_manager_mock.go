@@ -7,8 +7,8 @@ package mocks
 import (
 	"context"
 
-	"hanzo.ai/search-go"
 	mock "github.com/stretchr/testify/mock"
+	"hanzo.ai/search-go"
 )
 
 // NewMockmeilisearchWebhookManager creates a new instance of MockmeilisearchWebhookManager. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.

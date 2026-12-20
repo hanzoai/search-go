@@ -7,8 +7,8 @@ package mocks
 import (
 	"context"
 
-	"hanzo.ai/search-go"
 	mock "github.com/stretchr/testify/mock"
+	"hanzo.ai/search-go"
 )
 
 // NewMockmeilisearchDocumentReader creates a new instance of MockmeilisearchDocumentReader. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.
